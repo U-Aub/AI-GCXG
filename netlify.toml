@@ -1,0 +1,3 @@
+# https://docs.netlify.com/frameworks/next-js/overview/
+[build]
+  command = "npm run build"

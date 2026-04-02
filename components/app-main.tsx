@@ -1,8 +1,9 @@
 "use client"
 
 import { useState, useCallback, useMemo, useEffect } from "react"
+import Image from "next/image"
 import { useRouter } from "next/navigation"
-import { Camera, AlertCircle, User } from "lucide-react"
+import { AlertCircle, User } from "lucide-react"
 import { cn } from "@/lib/utils"
 import { Alert, AlertDescription } from "@/components/ui/alert"
 import { Button } from "@/components/ui/button"
@@ -139,7 +140,14 @@ export function AppMain() {
         <div className="mx-auto flex min-h-14 max-w-6xl flex-col gap-3 px-4 py-3 sm:flex-row sm:items-center sm:justify-between sm:py-0">
           <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-4">
             <div className="flex items-center gap-3">
-              <Camera className="h-5 w-5 shrink-0 text-primary" aria-hidden />
+              <Image
+                src="/logo.png"
+                alt="站点标志"
+                width={32}
+                height={32}
+                className="h-8 w-8 shrink-0 object-contain"
+                priority
+              />
               <nav
                 className="flex w-fit rounded-lg border border-border bg-muted/50 p-1"
                 aria-label="功能切换"

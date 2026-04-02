@@ -1,7 +1,8 @@
 "use client"
 
+import Image from "next/image"
 import { useState } from "react"
-import { Camera, Loader2 } from "lucide-react"
+import { Loader2 } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
 import { Label } from "@/components/ui/label"
@@ -54,7 +55,14 @@ export function LoginForm({ onLoggedIn }: LoginFormProps) {
     <div className="flex min-h-screen flex-col items-center justify-center bg-background px-4">
       <div className="w-full max-w-sm space-y-8 rounded-xl border border-border bg-card p-8 shadow-sm">
         <div className="flex flex-col items-center gap-2 text-center">
-          <Camera className="h-10 w-10 text-primary" aria-hidden />
+          <Image
+            src="/logo.png"
+            alt="站点标志"
+            width={56}
+            height={56}
+            className="h-14 w-14 object-contain"
+            priority
+          />
           <h1 className="text-xl font-semibold text-foreground">照片处理</h1>
           <p className="text-sm text-muted-foreground">请登录后使用证件照与旧照片功能</p>
         </div>
